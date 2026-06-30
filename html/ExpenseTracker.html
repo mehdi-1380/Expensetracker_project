@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="/css/ExpenseTracker.css">
+    <script src="/js/ExpenseTracker.js" defer></script>
+</head>
+<body>
+   
+    <section>
+        <header>
+            <div>
+                <p class="p">محاسبه درآمد و خرج</p>
+                <small id="s3">تومان ۰</small>
+            </div>
+            <div>
+                <div class="d">
+                    <p class="p">درآمد</p>
+                    <small id="s2">
+                        
+                    </small>
+                </div>
+                <div>
+                    <div class="progress-ring">
+                    <span></span>
+                    </div>
+                </div>
+                <div class="d">
+                    <p class="p" id="hazineha">
+                        هزینه ها
+                    </p>
+                    <small id="s1">
+                       
+                    </small>
+                </div>
+                
+            </div>
+        </header>
+        <main>
+            <div>
+                <div>
+                    <button  id = "hame" class="btn-black"  type="button" onclick="hame(event)">همه</button>
+                </div>
+                <div >
+                    <button id="daramd" class="btn-black"  type="button" onclick="daramad(event)">درآمد</button>
+                </div>
+                <div>
+                    <button id="hazine" class="btn-black"  type="button" onclick="hazine(event)" >هزینه ها</button>
+                </div>
+            </div>
+            <div>
+                <ul id="ul">
+                        
+                </ul>
+            </div>
+          
+            
+          
+        </main>
+        
+        <hr>
+        <footer>
+                <div class="dfooter">
+                    <button id="but" type="button" class="plus" onclick="plus()"  >
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                </div>
+                <div class="dfooter">
+                    <input id="put1" class="title" type="text" placeholder="عنوان">
+                </div>
+                <div class="dfooter">
+                    <input id="put2" class="amount" type="text" placeholder="تومان">
+                </div>
+                
+            
+        </footer>
+    </section>
+     <dialog class="dia">
+        <div class="dialog">
+                <div>
+                    <button type="button" onclick="closeModal()"><i class="fa-solid fa-close"></i></button>
+                    <p>
+                        ویرایش 
+                    </p>
+                    
+                </div>
+                <hr>
+                <div>
+                    <div>
+                        <label for="mablagh">مبلغ</label>
+                        <input type="text" id="amount" placeholder="مبلغ">
+                    </div>
+                     <div>
+                        <label for="onvan">عنوان</label>
+                        <input type="text" id="title" placeholder="عنوان">
+                    </div>
+                </div>
+                <hr>
+                <div class="butse">
+                     <button onclick="closeModal()">انصراف</button>
+                    <button onclick="saveEdit()" >ذخیره</button>
+                   
+                </div>
+                </div>
+    </dialog>
+</body>
+</html>

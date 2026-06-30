@@ -1,0 +1,345 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(135deg, #232626 0%, #035aa8 100%);
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+section{
+    background-color: #0673d0;
+    width: 30%;
+    height: 90vh;
+    border-radius: 10px;
+    margin: auto;
+}
+
+header{
+    background-color:#0673d0;
+    width: 100%;
+    
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+header > div:first-child{
+    width: 100%;
+    text-align: center;
+    color: #fff;
+    padding: 60px 0px 50px;
+
+}
+
+header:first-child p{
+    font-size: 1.7rem;
+    font-weight: 400;
+}
+
+header > div:last-child{
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    text-align: center;
+    color: #dfdcdc;
+    padding: 40px 0px;
+}
+
+small{
+    font-size: 1.1rem;
+    
+}
+
+.p{
+    margin-bottom: 10px;
+}
+
+.d{
+    width: 100%;
+}
+/* progress{
+    border-radius: 100%;
+}
+.progress-circle {
+ border-radius: 100%;
+} */
+ .progress-ring {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+
+  /* مقدار پیشرفت */
+  background: conic-gradient(
+    /* #4caf50 0% 0%, */
+    #e0e0e0 0% 0%
+  );
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.progress-ring::before {
+  content: "";
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  background: #0673d0;
+  border-radius: 50%;
+}
+
+.progress-ring span {
+  position: relative;
+  z-index: 1;
+  font-weight: bold;
+}
+main{
+    width: 100%;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    background-color: #fff;
+}
+main > div{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    
+}
+main > div  button{
+    border: none;
+    background-color: white;
+    font-size: 1.4rem;
+    padding: 15px;
+    color: #d2d2d2;
+}
+
+main > div button:hover{
+    cursor: pointer;
+}
+/* main > div button:active{
+    color: #232626;
+} */
+ main > div > ul{
+    width: 100%;
+    min-height: 300px;
+    max-height: 300px;
+    overflow-y: auto;
+    list-style: none;
+
+ }
+  main > div > ul li{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* padding: 10px; */
+    border-radius: 10px;
+    background-color: #eef3ff;
+    font-weight: 600;
+    font-size: 1rem;
+    margin: 5px 0px;
+ }
+ .parent{
+    display: flex;
+ }
+ .fa-trash{
+    color: #ffff;
+    
+ }
+ .fa-pencil{
+    color: white;
+ }
+  .pointer{
+    background-color: #0673d0!important;
+    border-radius: 0px!important;
+    color: white;
+ }
+
+ .icon{
+    background-color: red;
+    padding: 12px;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius:10px ;
+    visibility: hidden;
+ }
+ .icon:hover{
+    cursor: pointer;
+ }
+
+ main > div > ul li:hover .icon{
+   visibility: visible;
+ }
+ .disable-hover:hover .icon {
+    visibility: hidden!important;
+
+}
+.text{
+    padding: 10px;
+}
+ hr{
+    border: 0.5px solid #e2e2e2;
+ }
+dialog{
+    
+    margin: auto;
+    border: none;
+    border-radius: 5px;
+    box-shadow: 0px 0px 14px 1px rgb(137, 137, 137);
+    text-align: right;
+    direction: ltr;
+}
+.dialog > div input{
+    border: 1px solid #d2d2d2;
+    outline: none;
+    text-align: right;
+    padding: 10px;
+    border-radius: 5px;
+}
+ .dialog{
+    border: none;
+   border-radius: 5px;
+    display: flex;
+    /* background-color: #000000; */
+    flex-direction: column;
+    gap: 20px;
+    margin: auto;
+    padding: 15px 0px;
+    
+ }
+dialog label{
+    display: block;
+    padding: 5px;
+}
+
+ .dialog > div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 20px;
+ }
+ .dialog > div:first-child > button{
+    background-color: red;
+    padding: 3px;
+    border-radius: 3px;
+ }
+  .dialog > div:last-child{
+    display: flex;
+    justify-content: flex-start ;
+    gap: 5px;
+ }
+.dialog > div:last-child{
+    display: flex;
+    justify-content: flex-start ;
+    gap: 5px;
+ }
+ .dialog button{
+    border: none;
+    color: white;
+ }
+ .butse > button{
+    padding: 10px;
+    border-radius: 5px;
+
+ }
+ .butse > button:first-child{
+    background-color: red;
+ }
+ .butse > button:last-child{
+    background-color:#0673d0 ;
+ }
+ .dialog button:hover{
+    cursor: pointer;
+ }
+ footer{
+    width: 100%;
+    background-color: #fff;
+     border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-end;
+    padding: 10px;
+ }
+
+footer .dfooter{
+    visibility: visible;
+}
+
+ footer > div > input{
+    border: none;
+    text-align: right;
+     padding: 10px;
+     outline-color: #2e83cd;
+ }
+
+ footer > div > input::placeholder{
+    font-size: 1.4rem;
+    color: #d2d2d2;
+ }
+
+ footer > div button{
+    border: none;
+    background-color: #0673d0;
+    padding: 10px;
+    border-radius: 10px;
+ }
+ footer > div button:hover{
+    cursor: pointer;
+ }
+ .fa-plus{
+    color: #fff;
+    font-size: 1.2rem;
+ }
+.dis-none{
+    visibility: hidden!important;
+}
+
+
+
+/* Chrome, Edge, Safari */
+ul::-webkit-scrollbar{
+    width: 8px;
+}
+
+ul::-webkit-scrollbar-track{
+    /* background: #eef3ff; */
+    border-radius: 20px;
+    
+}
+
+ul::-webkit-scrollbar-thumb{
+    background: linear-gradient(
+        180deg,
+        #6aaaec 0%,
+        #0673d0 100%
+    );
+    border-radius: 20px;
+    border: 2px solid #eef3ff;
+}
+
+ul::-webkit-scrollbar-thumb:hover{
+    background: linear-gradient(
+        180deg,
+        #4f9cea 0%,
+        #035aa8 100%
+    );
+}
+
+.mehdi{
+    color: black!important;
+}
